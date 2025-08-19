@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>GitHub Random Repository Finder</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+    <div class="container">
+        <div class="hero">
+            <h1>GitHub Random Repository Finder</h1>
+            <p class="subtitle">Pick a language, discover something new—beautifully animated.</p>
+
+            <div class="panel">
+                <div class="controls">
+                    <label for="language">Language</label>
+                    <select id="language">
+                        <option value="JavaScript">JavaScript</option>
+                        <option value="TypeScript">TypeScript</option>
+                        <option value="Python">Python</option>
+                        <option value="Java">Java</option>
+                        <option value="Go">Go</option>
+                        <option value="C++">C++</option>
+                        <option value="C#">C#</option>
+                        <option value="Ruby">Ruby</option>
+                        <option value="PHP">PHP</option>
+                        <option value="Rust">Rust</option>
+                        <option value="Kotlin">Kotlin</option>
+                        <option value="Swift">Swift</option>
+                        <option value="Scala">Scala</option>
+                        <option value="Elixir">Elixir</option>
+                        <option value="Haskell">Haskell</option>
+                        <option value="Dart">Dart</option>
+                    </select>
+
+                    <button id="fetchBtn" class="btn">Find Random Repo ✨</button>
+                    <button id="refreshBtn" class="btn secondary hidden">Refresh 🔄</button>
+                </div>
+
+                <div class="row" style="margin-top:10px;">
+                    <input id="token" class="token" type="password"
+                        placeholder="Optional: GitHub token for higher rate limits" />
+                    <span class="small">Hint: Add a token to avoid rate limits. No data is stored.</span>
+                </div>
+            </div>
+
+            <div id="status" class="status"></div>
+        </div>
+
+        <div id="result" class="card hidden">
+            <div class="name" id="repoName"></div>
+            <p class="desc" id="repoDesc"></p>
+            <div class="metrics">
+                <div class="metric"><span>⭐ Stars</span><span class="bubble" id="stars">0</span></div>
+                <div class="metric"><span>🍴 Forks</span><span class="bubble" id="forks">0</span></div>
+                <div class="metric"><span>🐞 Open issues</span><span class="bubble" id="issues">0</span></div>
+            </div>
+        </div>
+    </div>
+    <script src="new.js"></script>
+</body>
+
+</html>
